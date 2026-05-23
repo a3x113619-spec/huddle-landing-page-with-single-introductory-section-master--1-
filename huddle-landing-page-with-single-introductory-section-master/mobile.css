@@ -1,0 +1,11 @@
+body {
+    background-image: url('./images/bg-mobile.svg');
+    background-color: rgb(105, 45, 184);
+    background-size: 96rem;
+    color: white;
+}
+
+header {
+    padding-top: 30px;
+    padding-left: 40px;
+}
